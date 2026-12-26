@@ -1349,7 +1349,7 @@ main, footer { position: relative; z-index: 1; }
 .live-dot,.role-mark
 { width:6px; height:6px; border-radius:50%; background:var(--accent); box-shadow:0 0 14px rgba(var(--accent-rgb),.85); }
 .landing-name {
-  margin:0; font:700 clamp(68px,8.4vw,124px)/.84 "Space Grotesk",sans-serif;
+  margin:0; font:400 clamp(48px,8.4vw,124px)/.84 "Space Grotesk",sans-serif;
   letter-spacing:-.09em; color:#f3f4f6; text-wrap:balance;
 }
 .landing-name>span { color:#d9dde4; }
